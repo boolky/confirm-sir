@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>Confirmation · SIR Côte d'Ivoire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Montserrat:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #f0f4f8 0%, #d0dce6 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: #1a2a3a;
+            line-height: 1.5;
+        }
+
+        .header {
+            background: #1a7a9a;
+            color: white;
+            padding: 0.6rem 1rem;
+            border-bottom: 6px solid #d44a2a;
+            box-shadow: 0 4px 20px rgba(26, 122, 154, 0.3);
+            position: relative;
+        }
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: #d44a2a;
+            border-radius: 0 0 4px 4px;
+        }
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1rem;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        .logo-icon {
+            font-size: 2.4rem;
+            color: white;
+            background: rgba(255,255,255,0.15);
+            padding: 0.3rem 0.6rem;
+            border-radius: 8px;
+            font-weight: 900;
+            font-family: "Montserrat", sans-serif;
+            letter-spacing: 2px;
+        }
+        .logo-text h1 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+            font-family: "Montserrat", sans-serif;
+            color: #ffffff;
+            line-height: 1;
+        }
+        .logo-text h1 span {
+            color: #ffcc00;
+        }
+        .logo-text p {
+            font-size: 0.55rem;
+            opacity: 0.9;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-top: 2px;
+            color: #e0f0f8;
+            font-weight: 500;
+        }
+
+        .main-container {
+            flex: 1;
+            max-width: 700px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            width: 100%;
+        }
+
+        .confirmation-card {
+            background: white;
+            border-radius: 40px;
+            box-shadow: 0 25px 45px -12px rgba(26, 122, 154, 0.25);
+            overflow: hidden;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .confirmation-header {
+            background: linear-gradient(135deg, #1a7a9a 0%, #1a5a7a 100%);
+            padding: 2rem;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .confirmation-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: #d44a2a;
+        }
+
+        .confirmation-icon {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            animation: pulse 0.6s ease-in-out;
+            color: #ffcc00;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .confirmation-header h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        .confirmation-header p {
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        .confirmation-body {
+            padding: 2rem;
+        }
+
+        .info-box {
+            background: #f5f8fc;
+            border-radius: 24px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid #d44a2a;
+        }
+
+        .info-box h3 {
+            color: #1a5a6a;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.2rem;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        .info-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .info-box li {
+            padding: 0.7rem 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid #e0e8ee;
+        }
+
+        .info-box li:last-child {
+            border-bottom: none;
+        }
+
+        .info-box li i {
+            color: #d44a2a;
+            width: 24px;
+            font-size: 1.1rem;
+        }
+
+        .warning-box {
+            background: #fcf9f5;
+            border-radius: 20px;
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid #d44a2a;
+        }
+
+        .warning-box i {
+            font-size: 1.8rem;
+            color: #d44a2a;
+        }
+
+        .warning-box p {
+            color: #3a3a2a;
+            font-size: 0.9rem;
+        }
+
+        .warning-box strong {
+            color: #1a7a9a;
+        }
+
+        .btn-home {
+            background: #1a7a9a;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            width: 100%;
+            justify-content: center;
+            transition: 0.2s;
+            text-decoration: none;
+            font-family: "Inter", sans-serif;
+        }
+
+        .btn-home:hover {
+            background: #1580a0;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(26, 122, 154, 0.4);
+        }
+
+        .btn-home i {
+            color: #ffcc00;
+        }
+
+        .footer {
+            background: #1a7a9a;
+            color: #d0e8f0;
+            padding: 1.2rem 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            border-top: 6px solid #d44a2a;
+        }
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 0.7rem;
+        }
+        .footer i {
+            color: #ffcc00;
+        }
+
+        @media (max-width: 550px) {
+            .confirmation-header h2 {
+                font-size: 1.4rem;
+            }
+            .confirmation-body {
+                padding: 1.5rem;
+            }
+            .info-box li {
+                font-size: 0.9rem;
+            }
+            .warning-box {
+                flex-direction: column;
+                text-align: center;
+            }
+            .logo-text h1 {
+                font-size: 1.4rem;
+            }
+            .logo-text p {
+                font-size: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-area">
+                <span class="logo-icon">SIR</span>
+                <div class="logo-text">
+                    <h1>S<span>IR</span></h1>
+                    <p>Société Ivoirienne de Raffinage</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="confirmation-card">
+            <div class="confirmation-header">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Inscription enregistrée !</h2>
+                <p>Votre dossier a bien été transmis à la Direction des RH de SIR</p>
+            </div>
+            <div class="confirmation-body">
+                <div class="info-box">
+                    <h3><i class="fas fa-envelope"></i> Prochaines étapes</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Votre dossier est en cours de vérification par nos services</li>
+                        <li><i class="fas fa-clock"></i> Sous 24h, vous recevrez un email de confirmation</li>
+                        <li><i class="fas fa-file-alt"></i> Les documents seront examinés par la Direction des RH de SIR</li>
+                        <li><i class="fas fa-calendar-check"></i> Vous serez convoqué pour un entretien si votre dossier est complet</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <i class="fas fa-info-circle"></i>
+                    <p><strong>Information importante :</strong> Si vous n'avez pas reçu d'email dans les 48h, veuillez vérifier vos spams ou contacter la Direction des RH de SIR Côte d'Ivoire par WhatsApp au <strong>+225 05 01 25 72 23</strong>.</p>
+                </div>
+
+                <a href="#" class="btn-home" onclick="history.back(); return false;">
+                    <i class="fas fa-arrow-left"></i> Retour au formulaire
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <span>© 2026 SIR · Société Ivoirienne de Raffinage</span>
+            <span><i class="fas fa-shield"></i> CNPS · Conformité sociale</span>
+        </div>
+    </footer>
+
+    <script>
+        // Récupérer les paramètres de l'URL pour afficher le nom du candidat (optionnel)
+        const urlParams = new URLSearchParams(window.location.search);
+        const nom = urlParams.get('nom');
+        const prenom = urlParams.get('prenom');
+        
+        if (nom && prenom) {
+            const title = document.querySelector('.confirmation-header p');
+            if (title) {
+                title.innerHTML = `Merci ${prenom} ${nom}, votre dossier a bien été transmis à la Direction des RH de SIR`;
+            }
+        }
+    </script>
+</body>
+</html>
